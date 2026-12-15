@@ -1,4 +1,8 @@
-# React + Vite
+# Netflix Clone
+
+Live website: [netflix-clone-demo-suyamode.vercel.app](https://netflix-clone-demo-suyamode.vercel.app/)
+
+## React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
