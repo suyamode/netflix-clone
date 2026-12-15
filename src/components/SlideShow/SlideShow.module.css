@@ -1,0 +1,85 @@
+.title {
+  color: white;
+  /* added style to make it responsive */
+  margin-top: clamp(24px, 5vw, 50px);
+  margin-bottom: 0;
+  padding-left: clamp(16px, 4vw, 50px);
+  font-size: clamp(1.1rem, 2.4vw, 1.5rem);
+}
+
+/* Make wrapper stable */
+.Row {
+  position: relative;
+  /* new added */
+  overflow-x: clip; /* clip sideways only, not vertically */
+}
+
+/* Swiper container */
+.Row :global(.swiper) {
+  /* height: 265px;
+  padding: 0 50px;  */
+  /* Swiper container: height now follows the poster, with room for the hover card */
+  height: auto;
+  padding: 40px clamp(16px, 4vw, 50px);
+  overflow: visible;
+}
+/* new */
+.Row:hover {
+  z-index: 10;
+}
+
+/* Slides */
+.Row :global(.swiper-slide) {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  /* makes it responsive */
+  height: auto;
+}
+
+/* Navigation buttons base style */
+.Row :global(.swiper-button-prev),
+.Row :global(.swiper-button-next) {
+  background: transparent !important;
+  color: white !important;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Smaller arrow icon */
+.Row :global(.swiper-button-prev::after),
+.Row :global(.swiper-button-next::after) {
+  font-size: 14px !important;
+}
+
+/* Show on hover */
+.Row:hover :global(.swiper-button-prev),
+.Row:hover :global(.swiper-button-next) {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* newly added style to make it responsive */
+/* Tablets */
+@media screen and (max-width: 1024px) {
+  .Row :global(.swiper) {
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+}
+
+/* Touch devices / phones: swipe instead of arrows */
+@media screen and (max-width: 768px), (hover: none) {
+  .Row :global(.swiper-button-prev),
+  .Row :global(.swiper-button-next) {
+    display: none;
+  }
+
+  .Row :global(.swiper) {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+}
