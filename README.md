@@ -1,88 +1,120 @@
- 
-```markdown
-# Netflix Clone
+# 🎬 Netflix Clone
 
-A Netflix-inspired movie discovery page built with React and Vite. It displays a featured title and browsable movie and TV categories using data from The Movie Database (TMDB).
+A modern, Netflix-inspired movie discovery experience built with **React** and **Vite**. Explore trending movies, discover TV shows, and browse curated entertainment categories powered by the **TMDB API**.
 
-**Live demo:** [netflix-clone-demo-suyamode.vercel.app](https://netflix-clone-demo-suyamode.vercel.app/)
+<p align="center">
+  <a href="https://netflix-clone-demo-suyamode.vercel.app/">
+    <img src="https://img.shields.io/badge/🚀_Live_Demo-Visit_Website-E50914?style=for-the-badge" alt="Live Demo"/>
+  </a>
+</p>
 
-## Features
+<p align="center">
+  <a href="https://netflix-clone-demo-suyamode.vercel.app/">🌐 Open the Live Website</a>
+</p>
 
-- Featured banner with a randomly selected title
-- TMDB-powered rows for Trending, Netflix Originals, Top Rated, Action, Comedy, Horror, Romance, and Documentaries
-- Responsive, Netflix-inspired layout
-- Movie and TV artwork and metadata
+---
 
-> This is a front-end demonstration. It is not affiliated with or endorsed by Netflix, and it does not provide Netflix accounts or streaming playback.
+## ✨ Features
 
-## Built with
+- 🎥 **Featured Banner** — Discover a randomly selected featured title.
+- 🔥 **Trending Movies** — Explore currently trending entertainment.
+- 📺 **Multiple Categories** — Browse Netflix Originals, Top Rated, Action, Comedy, Horror, Romance, and Documentaries.
+- 🖼️ **Rich Visuals** — Movie and TV posters, artwork, and metadata.
+- 📱 **Responsive Design** — Netflix-inspired interface for different screen sizes.
+- ⚡ **Dynamic Content** — Movie and TV data retrieved through the TMDB API.
 
-- React
-- Vite
-- Axios
-- TMDB API
-- Swiper
-- Lucide React and React Icons
+## 🛠️ Tech Stack
 
-## Getting started
+| Technology | Purpose |
+|---|---|
+| React | Component-based user interface |
+| Vite | Development server and build tooling |
+| Axios | HTTP requests |
+| TMDB API | Movie and TV show data |
+| Swiper | Interactive content sliders |
+| Lucide React | Interface icons |
+| React Icons | Additional icon library |
+
+## 🚀 Getting Started
+
+Follow these steps to run the project locally.
 
 ### Prerequisites
 
-- Node.js
+Make sure you have the following installed:
+
+- [Node.js](https://nodejs.org/)
 - npm
 - A TMDB API key
 
 ### Installation
 
-1. Clone the repository and install dependencies:
+**1. Clone the repository**
 
-   ```bash
-   git clone https://github.com/suyamode/netflix-clone.git
-   cd netflix-clone
-   npm install
-   ```
+```bash
+git clone https://github.com/suyamode/netflix-clone.git
+cd netflix-clone
+```
 
-2. Create a `.env.local` file in the project root and add your TMDB API key:
+**2. Install dependencies**
 
-   ```env
-   VITE_TMDB_API_KEY=your_tmdb_api_key
-   ```
+```bash
+npm install
+```
 
-3. Start the development server:
+**3. Configure your environment variables**
 
-   ```bash
-   npm run dev
-   ```
+Create a `.env.local` file in the project root:
 
-Vite will print the local URL in the terminal.
+```env
+VITE_TMDB_API_KEY=your_tmdb_api_key
+```
 
-## Available scripts
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+Vite will provide a local URL in your terminal.
+
+## 📜 Available Scripts
 
 | Command | Description |
-| --- | --- |
+|---|---|
 | `npm run dev` | Start the development server |
-| `npm run build` | Create a production build |
+| `npm run build` | Generate a production build |
 | `npm run preview` | Preview the production build locally |
 | `npm run lint` | Run Oxlint |
 
-## Project structure
+## 📁 Project Structure
 
 ```text
 src/
 ├── components/   # Header, banner, movie rows, cards, and footer
 ├── Data/         # Local movie data
 ├── Utility/      # TMDB API client and request URLs
-└── assets/       # Images and other app assets
+└── assets/       # Images and application assets
+
 Resources/        # Design references and project resources
 ```
 
-## TMDB attribution
+## 🎞️ API Attribution
+
+This project uses the [TMDB API](https://www.themoviedb.org/documentation/api) to retrieve movie and television data.
 
 This product uses the TMDB API but is not endorsed or certified by TMDB.
 
-The TMDB API key is used by the browser app to request movie data. Do not put private credentials or other secrets in Vite environment variables prefixed with `VITE_`; those values are exposed to the client.
+**Environment variable security:** Vite exposes variables prefixed with `VITE_` to the browser. Never store private credentials or server-side secrets in these variables.
 
-## License
+## ⚖️ Disclaimer
 
-This project is an educational/demo application. Netflix and TMDB names and marks belong to their respective owners.
-```
+This is an independent educational and portfolio project inspired by Netflix's interface. It is not affiliated with, endorsed by, or sponsored by Netflix. It does not provide Netflix accounts or streaming playback.
+
+Netflix and TMDB names and trademarks belong to their respective owners.
+
+---
+
+<p align="center">
+  Built with ❤️ using React, Vite, and TMDB.
+</p>
