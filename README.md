@@ -1,20 +1,88 @@
+ 
+```markdown
 # Netflix Clone
 
-Live website: [netflix-clone-demo-suyamode.vercel.app](https://netflix-clone-demo-suyamode.vercel.app/)
+A Netflix-inspired movie discovery page built with React and Vite. It displays a featured title and browsable movie and TV categories using data from The Movie Database (TMDB).
 
-## React + Vite
+**Live demo:** [netflix-clone-demo-suyamode.vercel.app](https://netflix-clone-demo-suyamode.vercel.app/)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Features
 
-Currently, two official plugins are available:
+- Featured banner with a randomly selected title
+- TMDB-powered rows for Trending, Netflix Originals, Top Rated, Action, Comedy, Horror, Romance, and Documentaries
+- Responsive, Netflix-inspired layout
+- Movie and TV artwork and metadata
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+> This is a front-end demonstration. It is not affiliated with or endorsed by Netflix, and it does not provide Netflix accounts or streaming playback.
 
-## React Compiler
+## Built with
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- Axios
+- TMDB API
+- Swiper
+- Lucide React and React Icons
 
-## Expanding the Oxlint configuration
+## Getting started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Prerequisites
+
+- Node.js
+- npm
+- A TMDB API key
+
+### Installation
+
+1. Clone the repository and install dependencies:
+
+   ```bash
+   git clone https://github.com/suyamode/netflix-clone.git
+   cd netflix-clone
+   npm install
+   ```
+
+2. Create a `.env.local` file in the project root and add your TMDB API key:
+
+   ```env
+   VITE_TMDB_API_KEY=your_tmdb_api_key
+   ```
+
+3. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+Vite will print the local URL in the terminal.
+
+## Available scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Create a production build |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run Oxlint |
+
+## Project structure
+
+```text
+src/
+├── components/   # Header, banner, movie rows, cards, and footer
+├── Data/         # Local movie data
+├── Utility/      # TMDB API client and request URLs
+└── assets/       # Images and other app assets
+Resources/        # Design references and project resources
+```
+
+## TMDB attribution
+
+This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+The TMDB API key is used by the browser app to request movie data. Do not put private credentials or other secrets in Vite environment variables prefixed with `VITE_`; those values are exposed to the client.
+
+## License
+
+This project is an educational/demo application. Netflix and TMDB names and marks belong to their respective owners.
+```
